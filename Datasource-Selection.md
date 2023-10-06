@@ -1,1 +1,14 @@
-aaaaa
+All EPA Datasources
+https://catalog.data.gov/organization/epa-gov
+
+Employment data (general)
+https://fred.stlouisfed.org/tags/series?t=employment&ob=pv&od=desc
+
+Main economic indicators
+https://fred.stlouisfed.org/tags/series?t=employment%3Bmei&rt=employment&ob=pv&od=desc
+
+Employment by industry
+https://fred.stlouisfed.org/tags/series?t=employment%3Bindustry%20productivity&ob=pv&od=desc
+
+
+https://catalog.data.gov/dataset/smart-location-database1
