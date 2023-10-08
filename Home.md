@@ -16,4 +16,5 @@ https://catalog.data.gov/dataset/smart-location-database1
 
 ## Other:
 [Climate data primer](https://www.climate.gov/maps-data/climate-data-primer)
+[National Center for Education Statistics blog](https://nces.ed.gov/blogs/nces/) (v useful, i've used their datasets before)
 [National Center for Education Statistics blog](https://nces.ed.gov/blogs/nces/)
