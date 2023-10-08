@@ -13,3 +13,6 @@ https://fred.stlouisfed.org/tags/series?t=employment%3Bindustry%20productivity&o
 
 ## Specific sets:
 https://catalog.data.gov/dataset/smart-location-database1
+
+## Other:
+(Climate data primer)[https://www.climate.gov/maps-data/climate-data-primer]
